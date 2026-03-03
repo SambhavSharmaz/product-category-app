@@ -1,0 +1,7 @@
+package com.casestudy.product_category_app.exception;
+
+public class InvalidProductDataException extends RuntimeException {
+    public InvalidProductDataException(String message) {
+        super(message);
+    }
+}
